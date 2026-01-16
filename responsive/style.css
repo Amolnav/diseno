@@ -1,0 +1,215 @@
+/* --- ESTILOS GENERALES (Visuales, no estructurales) --- */
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 { text-align: center; }
+
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.desc {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* El "lienzo" donde harás los ejercicios */
+.container {
+    background-color: #e0e0e0; /* Gris fondo */
+    border: 2px dashed #999;
+    padding: 10px;
+    margin-bottom: 20px;
+    /* IMPORTANTE: Para simular RWD aquí, quizás quieras usar resize */
+    resize: horizontal; 
+    overflow: auto;
+    width: 100%;
+    min-width: 300px;
+}
+
+/* --- COLORES PARA LOS ELEMENTOS INTERNOS --- */
+
+/* Pattern 1: Tiny */
+.content-box { background: #fff; padding: 10px; border: 1px solid #ccc; }
+@media (min-width: 600px) {
+  .content-box {
+    padding: 20px;
+    font-size: 1.5em;
+  }
+}
+
+@media (min-width: 800px) {
+  .content-box {
+    padding: 40px;
+    font-size: 2em;
+  }
+}
+/* Pattern 2: Fluid */
+.box { 
+    background: #3498db; 
+    color: white; 
+    padding: 20px; 
+    text-align: center; 
+    margin: 5px; /* Margen para ver separación */   
+}
+@media (min-width: 600px) {
+  .c2,
+  .c3 {
+    width: 50%;
+  }
+}
+
+@media (min-width: 800px) {
+  .c1 {
+    width: 60%;
+  }
+  .c2 {
+    width: 40%;
+  }
+  .c3 {
+    width: 33.3%;
+  }
+
+  .pattern-fluid {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+
+/* Pattern 3: Column Drop */
+.col { padding: 20px; text-align: center; color: white; margin: 5px; }
+.main { background: #2ecc71; } /* Verde */
+.sidebar-1 { background: #e67e22; } /* Naranja */
+.sidebar-2 { background: #e74c3c; } /* Rojo */
+
+/* Column Drop */
+.pattern-drop {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-flow: row wrap;
+  flex-flow: row wrap;
+}
+
+.main,
+.sidebar-1,
+.sidebar-2 {
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .main {
+    width: 60%;
+    -webkit-order: 2;
+    order: 2;
+  }
+
+  .sidebar-1 {
+    width: 40%;
+    -webkit-order: 1;
+    order: 1;
+  }
+
+  .sidebar-2 {
+    width: 100%;
+    -webkit-order: 3;
+    order: 3;
+  }
+}
+
+@media (min-width: 800px) {
+  .sidebar-1,
+  .sidebar-2 {
+    width: 20%;
+  }
+}
+
+
+/* Pattern 4: Shifter */
+.block { padding: 15px; text-align: center; color: white; margin: 2px;}
+.header { background: #34495e; }
+.nav { background: #e67e22; }
+.content { background: #ecf0f1; color: #333; height: 100px;}
+.footer { background: #7f8c8d; }
+
+/* Layout Shifter */
+.pattern-shifter {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-flow: row wrap;
+  flex-flow: row wrap;
+}
+
+.nav,
+.header,
+.content,
+.footer {
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .nav {
+    width: 25%;
+    height: 100vh;
+  }
+
+  .content {
+    width: 75%;
+  }
+}
+
+@media (min-width: 800px) {
+  .pattern-shifter {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Pattern 5: Off Canvas */
+.pattern-canvas {
+    position: relative;
+    overflow: hidden; /* Clave para off-canvas */
+    height: 200px; /* Altura fija para el demo */
+    display: flex;
+}
+
+/* Panel oculto */
+.off-canvas-panel {
+    background: #2c3e50;
+    color: white;
+    width: 200px;
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    left: -200px; /* Fuera del contenedor */
+    height: 100%;
+    transition: left 0.3s ease;
+}
+
+/* Contenido principal */
+.canvas-content {
+    background: white;
+    padding: 20px;
+    flex: 1;
+}
+
+/* Mostrar el panel al hacer hover */
+.pattern-canvas:hover .off-canvas-panel {
+    left: 0;
+}
+

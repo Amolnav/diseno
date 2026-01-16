@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Patrones RWD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📱 Patrones de Diseño Responsivo</h1>
+    <p>Usa este HTML para practicar. No toques el HTML, haz toda la magia en el CSS.</p>
+
+    <div class="section">
+        <h2>1. Tiny Tweaks</h2>
+        <p class="desc">Es el patrón más simple y sencillo de implementar de todos. Se basa en una sóla columna para el contenido.</p>
+        
+        <div class="example">
+            <div class="label">Contenedor de texto único</div>
+            <div class="container pattern-tiny">
+                <div class="content-box">
+                    <h3>Título del Artículo</h3>
+                    <p>Este es un texto simple. En "Tiny Tweaks", no cambiamos el layout drásticamente. Simplemente ajustamos el <code>font-size</code>, reducimos márgenes o simplificamos detalles cuando el espacio es reducido.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Mostly Fluid</h2>
+        <p class="desc">Este patrón consiste en tener una grilla o Grid de tamaño flexible.</p>
+
+        <div class="example">
+            <div class="label">Grid Fluido</div>
+            <div class="container pattern-fluid">
+                <div class="box c1">Caja 1</div>
+                <div class="box c2">Caja 2</div>
+                <div class="box c3">Caja 3</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Column Drop</h2>
+        <p class="desc"> Este patrón consiste en que cada bloque de contenido, que en un smartphone vemos en filas, vaya formando columnas según vaya siendo más grande la pantalla del dispositivo.</p>
+
+        <div class="example">
+            <div class="label">Layout de 3 columnas</div>
+            <div class="container pattern-drop">
+                <div class="col main">
+                    Main Content (Grande)
+                </div>
+                <div class="col sidebar-1">
+                    Sidebar A
+                </div>
+                <div class="col sidebar-2">
+                    Sidebar B
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Layout Shifter</h2>
+        <p class="desc">Este es uno de los patrones más complejos. Consiste en mover los bloques de contenido cambiando totalmente el Layout, de ahí el nombre del patrón.</p>
+
+        <div class="example">
+            <div class="label">Reordenamiento visual</div>
+            <div class="container pattern-shifter">
+                <header class="block header">Header</header>
+                <nav class="block nav">Nav</nav>
+                <main class="block content">Main Content</main>
+                <footer class="block footer">Footer</footer>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. Off Canvas</h2>
+        <p class="desc">Objetivo: El menú (panel) debe vivir fuera del contenedor (overflow: hidden) y entrar al hacer hover o focus (o usando un checkbox hack).</p>
+
+        <div class="example">
+            <div class="label">Menú oculto lateral</div>
+            <div class="container pattern-canvas">
+                
+                <nav class="off-canvas-panel">
+                    <ul>
+                        <li>Menu 1</li>
+                        <li>Menu 2</li>
+                        <li>Menu 3</li>
+                    </ul>
+                </nav>
+
+                <div class="canvas-content">
+                    <button class="toggle-btn">☰ Abrir</button>
+                    <p>Aquí va el contenido principal del sitio. El menú está escondido a la izquierda.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+

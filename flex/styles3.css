@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.label {
+    background: #555;
+    color: white;
+    padding: 5px 10px;
+    display: inline-block;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.container {
+    display: flex;
+    background: #ddd;
+    border: 2px solid #333;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.item, .item1, .item2, .item3 {
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 5px;
+    min-width: 60px;
+}
+
+.item1 { background-color: #e91e63; }
+.item2 { background-color: #f44336; }
+.item3 { background-color: #2196f3; }
+
+.justify-start { justify-content: flex-start; }
+.justify-end { justify-content: flex-end; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+.justify-evenly { justify-content: space-evenly; }
