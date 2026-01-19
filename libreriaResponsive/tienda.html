@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stories & Coffee - Tienda</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Personalización opcional para que la barra de scroll sea más bonita */
+        .store-products-grid::-webkit-scrollbar {
+            width: 8px;
+        }
+        .store-products-grid::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 4px;
+        }
+        .store-products-grid::-webkit-scrollbar-thumb {
+            background: #00aacc; /* Color Cyan de tu marca */
+            border-radius: 4px;
+        }
+        .store-products-grid::-webkit-scrollbar-thumb:hover {
+            background: #0088aa;
+        }
+
+        /* Estilo para que el enlace del título no parezca un link azul estándar */
+        .book-link {
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .book-link:hover {
+            color: #00aacc; /* Cambia a cyan al pasar el ratón */
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <header class="main-header">
+        <input type="checkbox" id="menu-toggle">
+
+        <div class="brand-area">
+            <div style="width:80px; height:80px; border-radius:50%; overflow:hidden; display:flex; justify-content:center; align-items:center; border: 2px solid #fff; flex-shrink: 0;">
+                <img src="img/logo.png" alt="Logo" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            
+            <span class="brand-text" style="margin-left: 15px;">Stories & Coffee</span>
+            
+            <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        </div>
+
+        <div class="header-search">
+            <input type="search" placeholder="Buscar en la web...">
+        </div>
+
+        <nav class="nav-buttons">
+            <a href="index.html" class="nav-btn">Tu librería</a>
+            <a href="tienda.html" class="nav-btn">Compra On-line</a>
+            <a href="#contacto" class="nav-btn">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="store-grid-layout">
+
+        <aside class="content-box bg-yellow-flat sidebar-content">
+            
+            <div class="filter-group">
+                <div class="filter-title">• Título: 🔍</div>
+            </div>
+
+            <div class="filter-group">
+                <div class="filter-title">• Filtrar por</div>
+                <div class="checkbox-list">
+                    <label><input type="checkbox"> Todos los productos</label>
+                    <label><input type="checkbox"> Oferta</label>
+                    <label><input type="checkbox"> Infantiles</label>
+                    <label><input type="checkbox"> Fantasia</label>
+                    <label><input type="checkbox"> Amor</label>
+                    <label><input type="checkbox"> Suspense</label>
+                </div>
+            </div>
+
+        </aside>
+
+        <main class="content-box bg-yellow-flat">
+            
+            <div class="store-products-grid" id="productsGrid">
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">
+                        <a href="producto.html" class="book-link">Angel the Pig</a>
+                    </h3>
+                    <span class="store-book-price">10.99$</span>
+                    <a href="producto.html">
+                        <img src="img/angel-pig.png" alt="Angel" class="store-book-img">
+                    </a>
+                    <p class="store-book-desc">
+                        Un cuento encantador sobre un cerdito especial que, con su amabilidad y espíritu amistoso, descubre la magia.
+                    </p>
+                    <button class="btn-buy" onclick="window.location.href='producto.html'">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Gonzalo el karateca</h3>
+                    <span class="store-book-price">15.99$</span>
+                    <img src="img/gonzalo-karateka.png" alt="Gonzalo" class="store-book-img">
+                    <p class="store-book-desc">
+                        Gonzalo, un joven karateka y trompetero, muestra que la verdadera fuerza está en combinar talentos.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                 <article class="store-book-card">
+                    <h3 class="store-book-title">Mario y AdamCum</h3>
+                    <span class="store-book-price">30.99$</span>
+                    <img src="img/mario-adam.png" alt="Mario" class="store-book-img">
+                    <p class="store-book-desc">
+                        Su amor desafía las leyes de sus mundos, obligándolos a luchar contra el prejuicio.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Angel the Pig II</h3>
+                    <span class="store-book-price">12.99$</span>
+                    <img src="img/angel-pig.png" alt="Angel" class="store-book-img">
+                    <p class="store-book-desc">
+                        El regreso del cerdito más amable de Güevejar en una nueva aventura.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Gonzalo Sinfónico</h3>
+                    <span class="store-book-price">18.99$</span>
+                    <img src="img/gonzalo-karateka.png" alt="Gonzalo" class="store-book-img">
+                    <p class="store-book-desc">
+                        Gonzalo lleva su trompeta a la gran ciudad para un concierto inolvidable.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                 <article class="store-book-card">
+                    <h3 class="store-book-title">Mario: El Origen</h3>
+                    <span class="store-book-price">25.99$</span>
+                    <img src="img/mario-adam.png" alt="Mario" class="store-book-img">
+                    <p class="store-book-desc">
+                        La precuela que explica cómo se conocieron en un mundo dividido.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Angel en el Espacio</h3>
+                    <span class="store-book-price">14.99$</span>
+                    <img src="img/angel-pig.png" alt="Angel" class="store-book-img">
+                    <p class="store-book-desc">
+                        Un viaje estelar donde la amabilidad conquista galaxias lejanas.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Karate Jazz</h3>
+                    <span class="store-book-price">16.99$</span>
+                    <img src="img/gonzalo-karateka.png" alt="Gonzalo" class="store-book-img">
+                    <p class="store-book-desc">
+                        Una fusión de artes marciales y música improvisada.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                 <article class="store-book-card">
+                    <h3 class="store-book-title">El Reino Prohibido</h3>
+                    <span class="store-book-price">29.99$</span>
+                    <img src="img/mario-adam.png" alt="Mario" class="store-book-img">
+                    <p class="store-book-desc">
+                        La batalla final por la aceptación y la libertad.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">
+                        <a href="producto.html" class="book-link">Angel the Pig</a>
+                    </h3>
+                    <span class="store-book-price">10.99$</span>
+                    <a href="producto.html">
+                        <img src="img/angel-pig.png" alt="Angel" class="store-book-img">
+                    </a>
+                    <p class="store-book-desc">
+                        Un cuento encantador sobre un cerdito especial que, con su amabilidad y espíritu amistoso, descubre la magia.
+                    </p>
+                    <button class="btn-buy" onclick="window.location.href='producto.html'">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Gonzalo el karateca</h3>
+                    <span class="store-book-price">15.99$</span>
+                    <img src="img/gonzalo-karateka.png" alt="Gonzalo" class="store-book-img">
+                    <p class="store-book-desc">
+                        Gonzalo, un joven karateka y trompetero, muestra que la verdadera fuerza está en combinar talentos.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                 <article class="store-book-card">
+                    <h3 class="store-book-title">Mario y AdamCum</h3>
+                    <span class="store-book-price">30.99$</span>
+                    <img src="img/mario-adam.png" alt="Mario" class="store-book-img">
+                    <p class="store-book-desc">
+                        Su amor desafía las leyes de sus mundos, obligándolos a luchar contra el prejuicio.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Angel the Pig II</h3>
+                    <span class="store-book-price">12.99$</span>
+                    <img src="img/angel-pig.png" alt="Angel" class="store-book-img">
+                    <p class="store-book-desc">
+                        El regreso del cerdito más amable de Güevejar en una nueva aventura.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                <article class="store-book-card">
+                    <h3 class="store-book-title">Gonzalo Sinfónico</h3>
+                    <span class="store-book-price">18.99$</span>
+                    <img src="img/gonzalo-karateka.png" alt="Gonzalo" class="store-book-img">
+                    <p class="store-book-desc">
+                        Gonzalo lleva su trompeta a la gran ciudad para un concierto inolvidable.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+                 <article class="store-book-card">
+                    <h3 class="store-book-title">Mario: El Origen</h3>
+                    <span class="store-book-price">25.99$</span>
+                    <img src="img/mario-adam.png" alt="Mario" class="store-book-img">
+                    <p class="store-book-desc">
+                        La precuela que explica cómo se conocieron en un mundo dividido.
+                    </p>
+                    <button class="btn-buy">COMPRAR</button>
+                </article>
+
+            </div>
+        </main>
+
+    </div>
+
+    <footer class="main-footer">
+        <div>Cookies y políticas de usuario</div>
+        <div>© 2025 Stories & Coffee. Todos los derechos reservados.</div>
+        <div class="social-icons">📷 📘 🐦</div>
+    </footer>
+
+</div> 
+
+<script>
+    function setTwoRowsHeight() {
+        const grid = document.getElementById('productsGrid');
+        const cards = grid.querySelectorAll('.store-book-card');
+        
+        if (cards.length > 0) {
+            const cardHeight = cards[0].getBoundingClientRect().height;
+            const gridStyle = window.getComputedStyle(grid);
+            const rowGap = parseFloat(gridStyle.rowGap) || 0;
+            const totalHeight = (cardHeight * 2) + rowGap + 5; 
+            
+            grid.style.maxHeight = `${totalHeight}px`;
+            grid.style.overflowY = 'auto'; 
+            grid.style.paddingRight = '10px'; 
+        }
+    }
+
+    window.addEventListener('load', setTwoRowsHeight);
+    window.addEventListener('resize', setTwoRowsHeight);
+</script>
+
+</body>
+</html>
